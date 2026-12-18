@@ -1,0 +1,101 @@
+<!-- {
+  "path": "contact",
+  "nav": "contact",
+  "title": "Contact Us | Village of Caregivers Durham",
+  "description": "Contact Village of Caregivers Durham for support, volunteering or partnership opportunities in Durham Region.",
+  "scripts": ["assets/contact.js"]
+} -->
+    <section class="page-hero">
+      <div class="container narrow">
+        <h1>Contact us</h1>
+        <p class="lead">Have a question, need help finding a service, or want to partner with us? Send us a message and we will reply within [number] business days.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="contact-form-wrap">
+          <h2>Send us a message</h2>
+          <div class="safety-note" role="note">
+            <p><strong>This form is not monitored around the clock.</strong> If you or someone you care for is in crisis, call <a href="tel:911">911</a> or <a href="tel:988">988</a>.</p>
+          </div>
+
+          <!--
+            FORM SETUP: every message must be emailed to the Village's Gmail address.
+            1. Create a free form at formspree.io using the Village's Gmail account
+               (so only authorized Village staff can see submissions).
+            2. Paste the form's address into data-endpoint below,
+               e.g. data-endpoint="https://formspree.io/f/abcd1234".
+            Each submission includes consent_given and consent_time as a record of consent.
+          -->
+          <form id="contact-form" class="contact-form" novalidate data-endpoint="">
+            <div id="form-errors" class="form-errors" tabindex="-1" hidden></div>
+
+            <div class="field">
+              <label for="name">Name <span class="req">(required)</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+              <p id="name-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="contact">Email or phone <span class="req">(required)</span></label>
+              <input id="contact" name="email_or_phone" type="text" autocomplete="email" required aria-describedby="contact-error">
+              <p id="contact-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="topic">I am contacting you about <span class="req">(required)</span></label>
+              <select id="topic" name="topic" required aria-describedby="topic-error">
+                <option value="">Choose one</option>
+                <option>Booking a Care Navigation session</option>
+                <option>Lived experience consultation for my organization</option>
+                <option>Getting support</option>
+                <option>Volunteering</option>
+                <option>Partnering</option>
+                <option>Media</option>
+                <option>Other</option>
+              </select>
+              <p id="topic-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="language">Preferred language <span class="optional">(optional)</span></label>
+              <input id="language" name="preferred_language" type="text">
+            </div>
+
+            <div class="field">
+              <label for="message">Message <span class="req">(required)</span></label>
+              <textarea id="message" name="message" rows="6" required aria-describedby="message-error"></textarea>
+              <p id="message-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="field field-check">
+              <input id="consent" name="consent_given" type="checkbox" value="yes" required aria-describedby="consent-error">
+              <label for="consent">I agree that Village of Caregivers Durham may <a href="{{root}}privacy/#privacy">collect and securely store</a> the information I share in this form, and use it only to respond to my message. I can ask for it to be updated or deleted at any time. <span class="req">(required)</span></label>
+              <p id="consent-error" class="field-error" hidden></p>
+            </div>
+
+            <input type="hidden" name="consent_time" id="consent-time" value="">
+            <input type="hidden" name="_subject" value="New message from the Village of Caregivers Durham website">
+
+            <!-- Spam trap: hidden from people; bots tend to fill it in. -->
+            <div class="hp" aria-hidden="true">
+              <label for="website">Leave this empty</label>
+              <input id="website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button type="submit" class="btn btn-primary" aria-disabled="true" aria-describedby="submit-hint">Send message</button>
+            <p id="submit-hint" class="small">Please check the consent box to send your message.</p>
+          </form>
+
+          <div id="form-status" class="form-status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+        </div>
+
+        <aside class="contact-aside" aria-labelledby="other-ways">
+          <h2 id="other-ways">Other ways to reach us</h2>
+          <p>Email: {{email}}</p>
+          <p>Instagram:<br><a class="ig-link" href="{{instagram}}" target="_blank" rel="noopener">{{instagramIcon}}{{instagramHandle}}{{newTab}}</a></p>
+          <p>Phone: [phone number]</p>
+        </aside>
+      </div>
+    </section>
