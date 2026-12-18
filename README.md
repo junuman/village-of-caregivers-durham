@@ -81,7 +81,7 @@ Setup:
       submissions. Paste its address into `data-endpoint=""` in `src/pages/contact.html`.
       Each message includes `consent_given` and `consent_time` as the record of consent.
       Until this is done, the form tells people to email instead.
-- [ ] Set the real domain in `baseUrl` in `build.js`.
+- [x] Domain set to villageofcaregiversdurham.com (`baseUrl` in `build.js`).
 - [ ] Privacy wording reviewed by someone familiar with Ontario privacy requirements.
 - [ ] Add a cookie notice if analytics or tracking are added.
 
@@ -105,3 +105,11 @@ Care Organization (review March 2027) and Generations together (review June 2027
 
 Before launch, test with WAVE or axe, keyboard only, NVDA or VoiceOver, 200% zoom, and real
 phones (an iPhone, an older Android phone and a tablet).
+
+## Publishing
+
+The site is hosted on GitHub Pages at https://villageofcaregiversdurham.com.
+Every push to `main` rebuilds and publishes it automatically
+(`.github/workflows/deploy.yml`); progress shows in the repository's **Actions** tab.
+DNS is managed at GoDaddy: four `A` records for `@` pointing to GitHub Pages, and a
+`CNAME` for `www` pointing to `junuman.github.io`.

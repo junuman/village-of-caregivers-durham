@@ -23,8 +23,8 @@ const SITE = {
   instagramHandle: "@villageofcaregivers.durham",
   // Region of Durham land acknowledgement page. Confirm before launch.
   landAckSource: "https://www.durham.ca/en/regional-government/land-acknowledgement.aspx",
-  // Replace with the real domain before launch (used for canonical links).
-  baseUrl: "https://www.villageofcaregiversdurham.ca",
+  // The live domain (used for canonical and link-preview URLs).
+  baseUrl: "https://villageofcaregiversdurham.com",
   // LOGO: when Arshia sends the logo files, put them in src/assets/brand/ and
   // change this to "assets/brand/VoCD_logo_original_white.png".
   logo: "assets/logo-placeholder.svg",
