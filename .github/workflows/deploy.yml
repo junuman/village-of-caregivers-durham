@@ -1,10 +1,14 @@
-# Builds the site with `node build.js` and publishes site/ to GitHub Pages
-# every time changes are pushed to main.
+# Builds the site with `node build.js` and publishes site/ to GitHub Pages.
+#
+# SWITCHED OFF: GitHub Actions is unavailable on the account (billing lock),
+# so the site is published with `node publish.js` instead. To switch automatic
+# deploys back on: add the push trigger below, and in the repo's
+# Settings → Pages set "Source" to "GitHub Actions".
+#   push:
+#     branches: [main]
 name: Deploy to GitHub Pages
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:

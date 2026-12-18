@@ -108,8 +108,19 @@ phones (an iPhone, an older Android phone and a tablet).
 
 ## Publishing
 
-The site is hosted on GitHub Pages at https://villageofcaregiversdurham.com.
-Every push to `main` rebuilds and publishes it automatically
-(`.github/workflows/deploy.yml`); progress shows in the repository's **Actions** tab.
+The site is hosted on GitHub Pages at https://villageofcaregiversdurham.com,
+served from the `gh-pages` branch.
+
+To publish changes:
+
+1. Edit files in `src/`.
+2. Run `node publish.js`. It builds the site and pushes it to `gh-pages`;
+   the live site updates in about a minute.
+3. Commit and push your source changes to `main` as usual, so they are backed up.
+
+(An automatic GitHub Actions deploy is in `.github/workflows/deploy.yml` but switched
+off while Actions is unavailable on the account; instructions to switch it on are in
+that file.)
+
 DNS is managed at GoDaddy: four `A` records for `@` pointing to GitHub Pages, and a
 `CNAME` for `www` pointing to `junuman.github.io`.
