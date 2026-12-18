@@ -189,7 +189,13 @@ function copyDir(from, to) {
 }
 
 function build() {
-  fs.rmSync(OUT, { recursive: true, force: true });
+  // Clear the old build. OneDrive or an open editor can briefly lock files on
+  // Windows, so retry, and if that still fails, just overwrite files in place.
+  try {
+    fs.rmSync(OUT, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
+  } catch (err) {
+    console.warn("Could not clear site/ (a file may be open or syncing); overwriting in place.");
+  }
   fs.mkdirSync(OUT, { recursive: true });
 
   const pagesDir = path.join(SRC, "pages");

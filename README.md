@@ -58,8 +58,8 @@ Files to get from Arshia:
 
 Content still to come (shown in square brackets on the site):
 
-- [ ] Reply time: `[number]` business days (Contact)
-- [ ] `[phone number]` (Contact)
+- [x] Reply time: 3-5 business days (Contact)
+- [x] Phone number (Contact)
 - [ ] Board bios, and confirmation that each director agrees to appear (About, `#board`)
 - [ ] Two potential directors (hidden until confirmed)
 - [ ] Conference details: online access, ticketed evening event (Events)
