@@ -124,9 +124,14 @@
     button.setAttribute("aria-disabled", "true");
     button.textContent = "Sending…";
 
+    var data = new FormData(form);
+    // If they gave an email address, pressing Reply in the inbox answers them directly.
+    var reach = document.getElementById("contact").value.trim();
+    if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(reach)) data.append("_replyto", reach);
+
     fetch(endpoint, {
       method: "POST",
-      body: new FormData(form),
+      body: data,
       headers: { Accept: "application/json" }
     })
       .then(function (res) {

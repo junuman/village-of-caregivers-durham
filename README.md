@@ -75,11 +75,10 @@ Links to add or confirm:
 
 Setup:
 
-- [ ] **Contact form:** create a form at [Formspree](https://formspree.io) using the Village's
+- [x] **Contact form:** connected to Formspree (https://formspree.io/f/xvkrbapn), using the Village's
       Gmail account, so every message is emailed there and only Village staff can see
       submissions. Paste its address into `data-endpoint=""` in `src/pages/contact.html`.
       Each message includes `consent_given` and `consent_time` as the record of consent.
-      Until this is done, the form tells people to email instead.
 - [x] Domain set to villageofcaregiversdurham.com (`baseUrl` in `build.js`).
 - [ ] Privacy wording reviewed by someone familiar with Ontario privacy requirements.
 - [ ] Add a cookie notice if analytics or tracking are added.
