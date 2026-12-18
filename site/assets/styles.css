@@ -247,11 +247,15 @@ main:focus { outline: none; }
 .hero { background: #fff; padding: clamp(2rem, 6vw, 4.5rem) 0; border-bottom: 1px solid var(--line); }
 .hero-grid { display: grid; gap: 2rem; align-items: center; }
 .hero-logo { text-align: center; }
-.hero-logo img { width: min(440px, 100%); }
+.hero-logo img { width: min(520px, 100%); height: auto; }
+/* the logo files have an off-white (253) background; multiply makes it vanish into white */
+.hero-logo img, .brand img { mix-blend-mode: multiply; }
 .subheading { font-family: var(--serif); font-size: clamp(1.3rem, 3vw, 1.6rem); color: var(--teal-text); margin-top: -0.3em; }
 .lead { font-size: 1.15rem; }
-.welcome-line { font-size: 1rem; color: var(--ink); margin: 0; }
-.welcome-line span { white-space: nowrap; }
+.welcome-label { font-size: 0.95rem; font-weight: 600; color: var(--teal-text); margin: 0 0 0.6rem; }
+.welcome-chips { list-style: none; margin: 0 0 1.5rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.welcome-chips li { background: var(--mist); color: var(--navy); border: 1px solid var(--line); border-radius: 999px; padding: 0.35rem 0.9rem; font-size: 1.05rem; font-weight: 600; line-height: 1.5; white-space: nowrap; }
+.welcome-chips li:first-child { background: var(--navy); color: #fff; border-color: var(--navy); }
 @media (min-width: 860px) {
   .hero-grid { grid-template-columns: 1.35fr 1fr; gap: 3rem; }
 }
@@ -527,7 +531,9 @@ details.selected-work h4 { margin-top: 1rem; font-family: var(--sans); font-weig
 .site-footer :focus-visible { outline-color: var(--leaf); }
 .footer-grid { display: grid; gap: 1.75rem; }
 @media (min-width: 800px) { .footer-grid { grid-template-columns: 1.3fr 1.2fr 1fr; gap: 2rem; } }
-.footer-name { font-family: var(--serif); font-size: 1.5rem; line-height: 1.2; }
+.footer-name { font-family: var(--serif); font-size: 1.5rem; line-height: 1.2; display: flex; align-items: center; gap: 0.75rem; }
+.footer-mark { flex: none; background: #fff; border-radius: 12px; padding: 4px; line-height: 0; }
+.footer-mark img { width: 48px; height: 48px; object-fit: contain; }
 .footer-heading { color: var(--leaf); font-family: var(--sans); font-weight: 700; font-size: 1rem; letter-spacing: 0.04em; margin-bottom: 0.6rem; }
 .footer-links { list-style: none; margin: 0; padding: 0; }
 .footer-links a { display: inline-flex; align-items: center; min-height: 44px; }

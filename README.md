@@ -47,11 +47,10 @@ If a page goes blank after an edit, check for a missing comma or quotation mark.
 
 Files to get from Arshia:
 
-- [ ] Logo files: `VoCD_logo_original_white.png`, `VoCD_favicon.ico`, `VoCD_favicon_512.png`,
-      `VoCD_apple_touch_icon_180.png`, `VoCD_social_share_1200x630.png`. Put them in
-      `src/assets/brand/`, then in `build.js` set `logo` to
-      `assets/brand/VoCD_logo_original_white.png` (and its real `logoWidth`/`logoHeight`)
-      and `favicon` to `assets/brand/VoCD_favicon.ico`. The current logo is a placeholder.
+- [x] Logo files are in `src/assets/brand/`, made from the supplied logo PDF and icon webp
+      (December 2026): header logo, large hero logo, favicon / phone icon, social share
+      image. To swap in new versions, replace those files and keep the same names (or
+      update the paths and sizes in `build.js`).
 - [ ] Headshots: Arshia, Farzana, Nidhi (`Nidhi_Gupta_headshot.jpg`), Junaid and the Board.
       Save as compressed WebP in `src/assets/photos/`; each spot in `src/pages/about.html`
       has a comment showing the tag to swap in. Until then, initials circles show.

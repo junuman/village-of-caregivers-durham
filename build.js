@@ -25,12 +25,16 @@ const SITE = {
   landAckSource: "https://www.durham.ca/en/regional-government/land-acknowledgement.aspx",
   // The live domain (used for canonical and link-preview URLs).
   baseUrl: "https://villageofcaregiversdurham.com",
-  // LOGO: when Arshia sends the logo files, put them in src/assets/brand/ and
-  // change this to "assets/brand/VoCD_logo_original_white.png".
-  logo: "assets/logo-placeholder.svg",
-  logoWidth: 220,
-  logoHeight: 52,
-  favicon: "assets/favicon-placeholder.svg",
+  // Logo files, made from the supplied logo (December 16, 2026). Use as supplied:
+  // never crop, recolour, stretch or redraw, and only on a white background.
+  logo: "assets/brand/VoCD_logo_header.png",      // header, 313 x 120
+  logoWidth: 313,
+  logoHeight: 120,
+  logoLarge: "assets/brand/VoCD_logo_large.png",  // Home page hero, 887 x 340
+  logoLargeWidth: 887,
+  logoLargeHeight: 340,
+  icon: "assets/brand/VoCD_icon.webp",            // the heart-and-home mark on its own
+  favicon: "assets/brand/VoCD_favicon_512.png",   // browser tab and phone home screen
   shareImage: "assets/brand/VoCD_social_share_1200x630.png",
 };
 
@@ -107,7 +111,7 @@ function footer(root) {
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <p class="footer-name">${SITE.name}</p>
+        <p class="footer-name"><span class="footer-mark"><img src="${root}${SITE.favicon}" alt="" width="48" height="48" loading="lazy"></span>${SITE.name}</p>
         <p>${SITE.tagline}</p>
         <p>Village of Caregivers Durham, Durham Region, Ontario</p>
       </div>
@@ -157,7 +161,11 @@ function layout(page, body, root) {
   <meta property="og:type" content="website">
   <meta property="og:image" content="${SITE.baseUrl}/${SITE.shareImage}">
   <meta name="theme-color" content="#03345f">
-  <link rel="icon" href="${root}${SITE.favicon}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="512x512" href="${root}${SITE.favicon}">
+  <link rel="apple-touch-icon" href="${root}${SITE.favicon}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@400;500;600;700&display=swap">
@@ -216,6 +224,8 @@ function build() {
       .replace(/\{\{instagramHandle\}\}/g, SITE.instagramHandle)
       .replace(/\{\{instagramIcon\}\}/g, INSTAGRAM_ICON)
       .replace(/\{\{logo\}\}/g, root + SITE.logo)
+      .replace(/\{\{logoLarge\}\}/g, root + SITE.logoLarge)
+      .replace(/\{\{icon\}\}/g, root + SITE.icon)
       .replace(/\{\{email\}\}/g, EMAIL)
       .replace(/\{\{newTab\}\}/g, NEW_TAB);
 

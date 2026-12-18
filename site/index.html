@@ -11,7 +11,11 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://villageofcaregiversdurham.com/assets/brand/VoCD_social_share_1200x630.png">
   <meta name="theme-color" content="#03345f">
-  <link rel="icon" href="./assets/favicon-placeholder.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="512x512" href="./assets/brand/VoCD_favicon_512.png">
+  <link rel="apple-touch-icon" href="./assets/brand/VoCD_favicon_512.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@400;500;600;700&display=swap">
@@ -33,7 +37,7 @@
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="./">
-        <img src="./assets/logo-placeholder.svg" alt="Village of Caregivers Durham, home" width="220" height="52">
+        <img src="./assets/brand/VoCD_logo_header.png" alt="Village of Caregivers Durham, home" width="313" height="120">
       </a>
       <a class="btn btn-primary btn-small header-join-mobile" href="https://forms.gle/k9t1gzfeaX3Ve4ai7" target="_blank" rel="noopener">Join<span class="visually-hidden"> (opens in a new tab)</span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
@@ -65,6 +69,16 @@
 <section class="hero">
       <div class="container hero-grid">
         <div class="hero-text">
+          <p class="welcome-label" id="welcome-label">A warm welcome, in some of the languages spoken across Durham</p>
+          <ul class="welcome-chips" aria-labelledby="welcome-label">
+            <li lang="en">Welcome</li>
+            <li lang="ur" dir="rtl">خوش آمدید</li>
+            <li lang="hi">स्वागत है</li>
+            <li lang="pa">ਜੀ ਆਇਆਂ ਨੂੰ</li>
+            <li lang="ta">வரவேற்கிறோம்</li>
+            <li lang="tl">Maligayang pagdating</li>
+            <li lang="gu">સ્વાગત છે</li>
+          </ul>
           <h1>Every caregiver needs a village</h1>
           <p class="subheading">Information. Resources. Connections.</p>
           <p class="lead">Somewhere in Durham tonight, someone is packing tomorrow's school lunch while waiting on a call back about a parent's home care. Someone else is learning, one appointment at a time, how to speak up for a partner in a hospital room, sometimes in a second language. Village of Caregivers Durham is for all of them, for the people they care for, and for the neighbours and friends who want to help. As Durham grows more diverse, we offer a free, welcoming community where caregivers find practical learning, peer support, and help navigating and connecting with the right health and community services across Durham, in ways that respect every culture, faith, gender, and language.</p>
@@ -72,18 +86,9 @@
             <a class="btn btn-primary" href="https://forms.gle/k9t1gzfeaX3Ve4ai7" target="_blank" rel="noopener">Join the Village<span class="visually-hidden"> (opens in a new tab)</span></a>
             <a class="btn btn-outline" href="./programs/">See how the Village works</a>
           </div>
-          <p class="welcome-line">
-            <span lang="en">Welcome</span> ·
-            <span lang="ur" dir="rtl"><bdi>خوش آمدید</bdi></span> ·
-            <span lang="hi">स्वागत है</span> ·
-            <span lang="pa">ਜੀ ਆਇਆਂ ਨੂੰ</span> ·
-            <span lang="ta">வரவேற்கிறோம்</span> ·
-            <span lang="tl">Maligayang pagdating</span> ·
-            <span lang="gu">સ્વાગત છે</span>
-          </p>
         </div>
         <div class="hero-logo">
-          <img src="./assets/logo-placeholder.svg" alt="Village of Caregivers Durham logo showing three people rising from a home beneath an open heart." width="440" height="104">
+          <img src="./assets/brand/VoCD_logo_large.png" alt="Village of Caregivers Durham logo showing three people rising from a home beneath an open heart." width="887" height="340" fetchpriority="high">
         </div>
       </div>
     </section>
@@ -125,7 +130,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <p class="footer-name">Village of Caregivers Durham</p>
+        <p class="footer-name"><span class="footer-mark"><img src="./assets/brand/VoCD_favicon_512.png" alt="" width="48" height="48" loading="lazy"></span>Village of Caregivers Durham</p>
         <p>Information. Resources. Connections.</p>
         <p>Village of Caregivers Durham, Durham Region, Ontario</p>
       </div>
