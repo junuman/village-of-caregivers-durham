@@ -80,6 +80,8 @@ Setup:
       submissions. Paste its address into `data-endpoint=""` in `src/pages/contact.html`.
       Each message includes `consent_given` and `consent_time` as the record of consent.
 - [x] Domain set to villageofcaregiversdurham.com (`baseUrl` in `build.js`).
+- [ ] **Chat assistant:** set up and deploy the Worker in `chat-worker/` (see `chat-worker/README.md`),
+      then set `chatEndpoint` in `build.js`. After content changes, redeploy it so it stays current.
 - [ ] Privacy wording reviewed by someone familiar with Ontario privacy requirements.
 - [ ] Add a cookie notice if analytics or tracking are added.
 

@@ -4,3 +4,7 @@
 Thumbs.db
 desktop.ini
 node_modules/
+
+# Chat worker (Cloudflare) local files
+.wrangler/
+.dev.vars

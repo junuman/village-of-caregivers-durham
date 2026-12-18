@@ -1,0 +1,16 @@
+{
+  "name": "voc-chat",
+  "private": true,
+  "description": "Village of Caregivers Durham website chat assistant (Cloudflare Worker)",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.0"
+  },
+  "type": "module"
+}

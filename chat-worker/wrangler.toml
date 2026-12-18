@@ -1,0 +1,20 @@
+# Cloudflare Worker for the website chat assistant. See README.md in this folder.
+name = "voc-chat"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Only these websites may use the assistant (comma-separated, no spaces needed).
+ALLOWED_ORIGINS = "https://villageofcaregiversdurham.com,https://www.villageofcaregiversdurham.com,http://villageofcaregiversdurham.com,http://www.villageofcaregiversdurham.com,http://localhost:8000"
+# Claude model. "claude-haiku-5-5" is much cheaper; "claude-opus-5-5" gives the best answers.
+MODEL = "claude-opus-5-5"
+
+# Each visitor (by IP address) can send at most 10 messages a minute.
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+
+  [ratelimits.simple]
+  limit = 10
+  period = 60
